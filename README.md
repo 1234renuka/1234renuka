@@ -26,39 +26,19 @@ React • Vite • TailwindCSS • JavaScript • HTML5 • CSS3
 Node.js • Express.js • MongoDB • Mongoose • JWT Auth  
 
 **Tools & Platforms:**  
-Git • GitHub • VS Code • Postman • Render • Vercel  
+Git • GitHub • VS Code  • Render • Vercel  
 
 ---
 
 ## 🌟 Featured Project
 
-👗 2. Velista – Modern Clothing Store
+###👗 Velista — Modern Clothing Store
 
-A stylish e-commerce fashion website built using:
+A stylish and responsive fashion e-commerce website built with
+React + Tailwind CSS + Framer Motion, featuring authentication, cart,
+checkout, multiple payment methods, and a clean animated UI.
 
-React + Tailwind + Framer Motion
-
-Node + MongoDB backend
-
-Cart, authentication, payments (COD / Stripe / Razorpay)
-
-Fully responsive animated UI
-
-🔗 Repo: (add your link)
-
-🚕 3. TaxiTop – Ad Display & Booking Platform
-
-A digital taxi-top advertising platform featuring:
-
-Multi-role UI (Admin + Driver + Advertiser)
-
-Elegant Ridenexa-style interface
-
-React Router + Custom Layouts
-
-Fully redesigned responsive UI
-
-🔗 Repo: (add your link)
+👉**GitHub:**https://github.com/1234renuka/Ecommerce-app
 
 ### 🍬 **ShudhMithaas — Indian Sweet Shop Platform**
 A full-stack e-commerce platform built with **React + Node.js**, featuring  
@@ -70,8 +50,7 @@ authentication, admin panel, coupons, cart, orders, and a modern pastel UI.
 
 ## 📫 Connect with Me
 
-💼 **LinkedIn:** *add here if you want*  
-📧 **Email:** *your email here*
+💼 **LinkedIn:** https://www.linkedin.com/in/renuka-thakur-97584a287/ 
 
 ---
 
